@@ -36,7 +36,7 @@ codereview-ai/
 
 ⚙️ Installation 
 1. Clone the repository
-git clone https://github.com/your-username/codereview-ai.git
+git clone https://github.com/adityaanantpatil/codereview-ai.git
 cd codereview-ai
 2. Install dependencies
 pip install -r requirements.txt
@@ -387,5 +387,6 @@ OLLAMA_MODEL=codellama:7b
 - Ollama quality depends on the model you pull.
 - Gemini output is usually more consistent for structured JSON.
 - Ollama is useful as a backup when Gemini has quota or high-demand errors.
-#   i n t e l l i a i - a r e n a - 2 0 2 6 - c h a m p s - w i n n e r  
+#   i n t e l l i a i - a r e n a - 2 0 2 6 - c h a m p s - w i n n e r 
+ 
  
